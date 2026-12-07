@@ -145,6 +145,22 @@ p {
   outline-offset: 2px;
 }
 
+.service-list {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 9px 24px;
+  margin: 0;
+}
+
+.service-list dt,
+.service-list dd {
+  margin: 0;
+}
+
+.service-list dt {
+  color: var(--muted);
+}
+
 .publication-list {
   display: grid;
   gap: 26px;
@@ -386,6 +402,15 @@ p {
   .news-item {
     grid-template-columns: 1fr;
     gap: 0;
+  }
+
+  .service-list {
+    grid-template-columns: 1fr;
+    row-gap: 0;
+  }
+
+  .service-list dd + dt {
+    margin-top: 9px;
   }
 
   .site-footer {

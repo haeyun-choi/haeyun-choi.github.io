@@ -6,6 +6,7 @@ This repository hosts the GitHub Pages website for:
 
 The site is a lightweight Jekyll academic homepage. Content is intentionally kept in simple data files:
 
+- `_data/service.yml`
 - `_data/news.yml`
 - `_data/publications.yml`
 

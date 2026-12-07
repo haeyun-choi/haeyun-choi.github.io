@@ -18,6 +18,16 @@ description: Academic personal website of Haeyun Choi
   <img class="profile-image" src="{{ '/assets/images/profile/avatar.jpg' | relative_url }}" alt="Portrait of Haeyun Choi">
 </section>
 
+<section aria-labelledby="service">
+  <h2 id="service">Service</h2>
+  <dl class="service-list">
+    {% for item in site.data.service %}
+      <dt>{{ item.role }}</dt>
+      <dd>{{ item.venues | join: ", " }}</dd>
+    {% endfor %}
+  </dl>
+</section>
+
 <section aria-labelledby="news">
   <h2 id="news">News</h2>
   {% assign news_items = site.data.news %}
