@@ -147,8 +147,8 @@ p {
 
 .service-list {
   display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  gap: 9px 24px;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 9px 12px;
   margin: 0;
 }
 
@@ -376,7 +376,8 @@ p {
     text-align: left;
   }
 
-  .news-item {
+  .news-item,
+  .service-list {
     grid-template-columns: 82px minmax(0, 1fr);
   }
 }
