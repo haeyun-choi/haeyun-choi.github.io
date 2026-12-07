@@ -1,5 +1,8 @@
 - date: "Nov. 2026"
-  text: "I received the Best Research Award (1st Place) from KSEA Central Virginia."
+  text_before: "I received the Best Research Award (1st Place) from "
+  link_text: "KSEA Central Virginia"
+  url: "https://www.ksea.org/"
+  text_after: "."
 
 - date: "Aug. 2026"
   text_before: "A paper (CasDeblurGS) is accepted to "
